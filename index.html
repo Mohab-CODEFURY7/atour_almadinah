@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>عطور المدينة - سوهاج</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="brand-logo">
+            <!-- ضع هنا لوجو البراند -->
+            <img src="LOGO.jpg" alt="LOGO.jpg" />
+        </div>
+        <h1>عطور المدينة</h1>
+        <div class="cart" id="cart-btn">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>🌟عطور المدينه-سر الجاذبيه يبدأ هنا🌟</h2>
+        <p>تسوق الآن واكتشف تشكيلتنا المميزة مع عروض وخصومات حصرية!</p>
+    </section>
+
+    
+   <div class="products-grid" id="products-grid">
+    <div class="product-card">
+        <img src="THE PERFUM/صورة واتساب بتاريخ 2025-08-10 في 14.12.30_2c7399ba.jpg" alt="Oud Maracuja" class="product-img"/>
+        <h3 class="product-title">Oud Maracuja</h3>
+        <p class="product-price">300 جنيه</p>
+        <div class="discount-label">خصم 10%</div>
+        <button class="add-to-cart-btn">أضف للسلة</button>
+    </div>
+    <div class="product-card">
+        <img src="THE PERFUM/صورة واتساب بتاريخ 2025-08-10 في 14.12.30_bcc85a5b.jpg" alt="عطر المدينة" class="product-img"/>
+        <h3 class="product-title">Roperto Cavalli</h3>
+        <p class="product-price">150 جنيه</p>
+        <div class="discount-label">خصم 20%</div>
+        <button class="add-to-cart-btn">أضف للسلة</button>
+    </div>
+    <!-- أضف المزيد من المنتجات هنا -->
+</div>
+
+    <!-- سلة التسوق المنبثقة -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <h2>سلة التسوق</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                الإجمالي: <span id="cart-total">0</span> جنيه
+            </div>
+            <button class="checkout-btn">إتمام الشراء</button>
+            <button class="close-cart-btn" id="close-cart-btn">إغلاق</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 عطور المدينة - سوهاج. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
